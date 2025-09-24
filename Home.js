@@ -212,3 +212,8 @@ console.log(index_re);
 let hi = "Hi buddy";
 let new_hi = hi.replace("buddy", "Pascal");
 console.log(new_hi)
+
+let number;
+do {
+ number = prompt("Please enter a number between 0 and 100: ");
+} while (!(number >= 0 && number < 100));
