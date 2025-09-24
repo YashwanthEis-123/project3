@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset=utf-8 />
+</head>
+<body onload = reverse()>
+<script>
+    function reverse(){
+    var x = prompt("write a number")
+    var y = x.split("");
+    var z = y.reverse().join(" ");
+    document.write(z);
+    }
+</script>    
+</body>
+
+<body onload="alphabet_order()">
+<script>
+function alphabet_order(str) 
+ { 
+return str.split('').sort().join(''); 
+ } 
+document.write(alphabet_order("webmaster"));</script>
+</body>
+
+<body>
+    <script>
+    let str = "aeiou";
+    console.log(str[0]);
+    </script>
+</body>
+
+<body>
+    <form>
+    Enter First Number:
+    <input type="text" id="firstNumber"> <br>
+    Enter Second Number:
+    <input type="text" id="secondNumber"><br><br>
+    <input type="button" onclick = "Multiply()" value="multiply">
+    <input type="button" onclick = "Divide()" value="divide">
+    </form>
+    <p>The Result is : <br>
+        <span id = "result"></span>
+    </p>
+    <script src="./javaScriptcode.js">
+    </script>
+
+</body>
+
+</html>
